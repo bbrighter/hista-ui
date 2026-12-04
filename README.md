@@ -11,6 +11,15 @@ Master is automatically deployed to production.
 
 [Vercel](https://vercel.com/bbrighters-projects/hista-ui) takes care of all deployments.
 
+## xlsx
+
+The package 'xlsx' is not available via *npm* anymore. To update it, get it via:
+```
+curl -O https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz
+pnpm install --save file:vendor/xlsx-0.20.3.tgz
+```
+Check which version is the latest and adapt accordingly. 
+
 ## License
 Copyright (C) 2026 Benjamin Heller
 
