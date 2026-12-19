@@ -63,6 +63,9 @@
 		"xlsx": "file:vendor/xlsx-0.20.3.tgz",
 		"zustand": "^5.1.0"
 	},
+	"comments": {
+		"undici": "override CVE"
+	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.11",
 		"@lingui/cli": "^6.13.0",
@@ -89,5 +92,8 @@
 		"vite": "^8.4.4",
 		"vite-plugin-checker": "^1.1.0",
 		"vitest": "^5.1.2"
+	},
+	"overrides": {
+		"undici": "^8.14.1"
 	}
 }
