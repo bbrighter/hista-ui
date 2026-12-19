@@ -7,3 +7,5 @@ minimumReleaseAge: 2880
 minimumReleaseAgeExclude:
   - '@bbrighter/auth-module'
 preferFrozenLockfile: true
+overrides:
+  undici: 8.14.1
