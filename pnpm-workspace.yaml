@@ -8,4 +8,4 @@ minimumReleaseAgeExclude:
   - '@bbrighter/auth-module'
 preferFrozenLockfile: true
 overrides:
-  undici: 8.14.1
+  undici: ">=8.14.1" # remove CVE
